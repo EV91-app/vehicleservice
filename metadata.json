@@ -1,0 +1,6 @@
+{
+  "name": "EV91 | Vehicle Service Management",
+  "description": "Centralized Fleet Maintenance & Google Sheets Portal for EV91 Vehicle Service Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

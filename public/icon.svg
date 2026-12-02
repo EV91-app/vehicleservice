@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="ev91-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#ev91-bg)" />
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="6" />
+  <!-- Electric Bolt + Service Wrench Emblem -->
+  <path d="M276 88L148 272h92l-24 152 148-196h-94l6-140z" fill="#ffffff" />
+  <!-- EV91 Badge Bar -->
+  <rect x="136" y="394" width="240" height="54" rx="16" fill="#0f172a" />
+  <text x="256" y="431" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="32" letter-spacing="3" fill="#ffffff">EV91</text>
+</svg>
